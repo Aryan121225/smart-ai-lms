@@ -1,0 +1,10 @@
+class Collections:
+    USERS = "users"
+    COURSES = "courses"
+    ENROLLMENTS = "enrollments"
+    DOCUMENTS = "documents"
+    DOCUMENT_CHUNKS = "document_chunks"
+    CHAT_SESSIONS = "chat_sessions"
+    QUIZZES = "quizzes"
+    QUIZ_ATTEMPTS = "quiz_attempts"
+    LEARNING_EVENTS = "learning_events"
