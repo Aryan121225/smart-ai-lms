@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart AI LMS
 
 A full-stack **Smart AI Learning Management System** featuring a **React.js + Tailwind CSS** frontend, **FastAPI** backend, **MongoDB** database, **OpenAI API** integration, and a PDF **RAG (Retrieval-Augmented Generation)** pipeline.
@@ -88,3 +89,17 @@ docker compose up --build
 ## Documentation
 - [System Architecture](docs/architecture.md)
 - [MongoDB Database Schema](docs/database_schema.md)
+=======
+# smart-ai-lms
+Build a Smart AI Learning Management System that uses Artificial Intelligence to personalize student learning, generate quizzes, evaluate answers, recommend study materials, and track academic performance.
+Technologies:* Python, FastAPI, React.js, Tailwind CSS, MongoDB, OpenAI API.
+
+- Developed an AI-powered Learning Management System with role-based access for students, teachers and administrators.
+- Integrated an AI learning assistant for interactive educational support.
+- Implemented AI-powered quiz and study-note generation.
+- Designed personalized learning recommendations based on student performance.
+- Built REST APIs using FastAPI and MongoDB for scalable data management.
+- Developed interactive dashboards for learning analytics and progress tracking.
+
+*Key Features:* AI Tutor, PDF-based Learning, Smart Quiz Generation, Automated Evaluation, Personalized Recommendations and Learning Analytics.
+>>>>>>> 8a7ea6faf69633e19fcd35e054cc7d0199019142
