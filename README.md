@@ -43,53 +43,6 @@ smart-ai-lms/
 └── README.md
 ```
 
-## Quick Start (Local)
-
-### Prerequisites
-- **Python 3.11+**
-- **Node.js 18+** (with `npm`)
-- **MongoDB 7+** (local instance or MongoDB Atlas connection string)
-- **OpenAI API Key** (optional for browsing & fallback mode; required for live GPT answers & OpenAI embeddings)
-
-### 1. Configure Environment
-Update `d:\smart-ai-lms\.env` (copied from `.env.example`):
-- Set `MONGODB_URL` (local `mongodb://localhost:27017` or Atlas URI)
-- Set `OPENAI_API_KEY`
-- Replace `SECRET_KEY` with a strong random secret
-
-### 2. Run Backend (FastAPI)
-```powershell
-cd d:\smart-ai-lms\backend
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-uvicorn app.main:app --reload --port 8000
-```
-API docs: `http://localhost:8000/docs`
-
-### 3. Run Frontend (React + Vite + Tailwind)
-```powershell
-cd d:\smart-ai-lms\frontend
-npm install
-npm run dev
-```
-App URL: `http://localhost:5173`
-
-### Demo Accounts (Seeded Automatically)
-When `SEED_SAMPLE_DATA=true` and the database is empty:
-- **Student:** `student@smartlms.ai` / `Student123!`
-- **Instructor:** `instructor@smartlms.ai` / `Instructor123!`
-
-## Quick Start (Docker)
-```powershell
-cd d:\smart-ai-lms
-docker compose up --build
-```
-
-## Documentation
-- [System Architecture](docs/architecture.md)
-- [MongoDB Database Schema](docs/database_schema.md)
-=======
 # smart-ai-lms
 Build a Smart AI Learning Management System that uses Artificial Intelligence to personalize student learning, generate quizzes, evaluate answers, recommend study materials, and track academic performance.
 Technologies:* Python, FastAPI, React.js, Tailwind CSS, MongoDB, OpenAI API.
